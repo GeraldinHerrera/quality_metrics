@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|c:\\users\\geraldin herrera\\downloads\\lamalacalculadora\\services\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|solutionrelative:services\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\controllers\\calculatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|solutionrelative:controllers\\calculatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\badcalc_verybad.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|solutionrelative:badcalc_verybad.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\models\\globals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3062C6C9-B8CC-5B59-11E3-A917E5BA3D45}|BadCalc_VeryBad.csproj|solutionrelative:models\\globals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 170,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\Services\\Calculator.cs",
+              "RelativeDocumentMoniker": "Services\\Calculator.cs",
+              "ToolTip": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\Services\\Calculator.cs",
+              "RelativeToolTip": "Services\\Calculator.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAAA8AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T01:45:36.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CalculatorController.cs",
+              "DocumentMoniker": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\Controllers\\CalculatorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CalculatorController.cs",
+              "ToolTip": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\Controllers\\CalculatorController.cs",
+              "RelativeToolTip": "Controllers\\CalculatorController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T01:43:26.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAmwBQAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T19:11:39.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Globals.cs",
+              "DocumentMoniker": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\Models\\Globals.cs",
+              "RelativeDocumentMoniker": "Models\\Globals.cs",
+              "ToolTip": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\Models\\Globals.cs",
+              "RelativeToolTip": "Models\\Globals.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAkAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T01:45:13.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BadCalc_VeryBad.csproj",
+              "DocumentMoniker": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\BadCalc_VeryBad.csproj",
+              "RelativeDocumentMoniker": "BadCalc_VeryBad.csproj",
+              "ToolTip": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\BadCalc_VeryBad.csproj",
+              "RelativeToolTip": "BadCalc_VeryBad.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-04T19:13:07.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Geraldin Herrera\\Downloads\\LaMalaCalculadora\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-04T19:17:26.037Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

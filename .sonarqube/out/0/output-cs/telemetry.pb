@@ -1,0 +1,1 @@
+bRLC:\Users\Geraldin Herrera\Downloads\LaMalaCalculadora\BadCalc_VeryBad.csproj¢net7.0òCSharp11

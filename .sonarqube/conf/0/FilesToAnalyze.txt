@@ -1,0 +1,7 @@
+﻿C:\Users\Geraldin Herrera\Downloads\LaMalaCalculadora\Controllers\CalculatorController.cs
+C:\Users\Geraldin Herrera\Downloads\LaMalaCalculadora\Models\Globals.cs
+C:\Users\Geraldin Herrera\Downloads\LaMalaCalculadora\Program.cs
+C:\Users\Geraldin Herrera\Downloads\LaMalaCalculadora\Services\Calculator.cs
+C:\Users\Geraldin Herrera\Downloads\LaMalaCalculadora\Utils\FileHelper.cs
+C:\Users\Geraldin Herrera\Downloads\LaMalaCalculadora\AUTO_PROMPT.txt
+C:\Users\Geraldin Herrera\Downloads\LaMalaCalculadora\README.md

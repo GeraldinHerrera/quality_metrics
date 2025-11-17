@@ -1,0 +1,6 @@
+projectKey=BadCalc_VeryBad
+serverUrl=http://localhost:9000
+serverVersion=25.11.0.114957
+dashboardUrl=http://localhost:9000/dashboard?id=BadCalc_VeryBad
+ceTaskId=fc338cf0-8b92-4f07-b845-fd49e987d6ac
+ceTaskUrl=http://localhost:9000/api/ce/task?id=fc338cf0-8b92-4f07-b845-fd49e987d6ac
